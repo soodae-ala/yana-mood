@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1f5">
+  <title>Для Яны ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="logo" href="#">little sunshine <span>✳</span></a>
+    <div class="top-note">маленький уголок счастья</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="dot"></span> сделано с теплом специально для тебя</div>
+      <h1>Яна, ты —<br><span>чья-то любимая</span><br>часть этого мира ♡</h1>
+      <p class="intro">На случай, если сегодня день не очень, напоминаю: ты намного круче, чем думаешь. А этот маленький сайт — просто повод улыбнуться.</p>
+      <button class="primary-btn" id="surpriseBtn">Нажми, если нужна улыбка <span>↗</span></button>
+      <div class="hero-sticker sticker-one">૮ ˶ᵔ ᵕ ᵔ˶ ა</div>
+      <div class="hero-sticker sticker-two">you are magic ✧</div>
+      <div class="sun-art"><div class="sun-face">☺</div></div>
+    </section>
+
+    <section class="compliments section">
+      <div class="section-heading">
+        <span class="mini-label">01 / напоминания</span>
+        <h2>Несколько фактов<br>о тебе, Яна</h2>
+      </div>
+      <div class="cards">
+        <article class="compliment-card pink">
+          <span class="card-icon">✿</span><span class="card-number">01</span>
+          <h3>Ты особенная</h3><p>Такой, как ты, больше нет. И это не банальная фраза — это факт.</p>
+        </article>
+        <article class="compliment-card yellow">
+          <span class="card-icon">☼</span><span class="card-number">02</span>
+          <h3>Ты справляешься</h3><p>Даже если не всё получается сразу, ты всё равно движешься вперёд.</p>
+        </article>
+        <article class="compliment-card lilac">
+          <span class="card-icon">♡</span><span class="card-number">03</span>
+          <h3>Ты достойна добра</h3><p>Заботы, спокойствия, искренних людей и дней, которые хочется запомнить.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-section section">
+      <div class="quote-mark">“</div>
+      <p id="quote">Даже у самого пасмурного неба есть привычка однажды становиться розовым.</p>
+      <button class="text-btn" id="quoteBtn">Ещё одно напоминание ↻</button>
+    </section>
+
+    <section class="little-things section">
+      <div class="section-heading">
+        <span class="mini-label">02 / инструкция на сегодня</span>
+        <h2>Твой план<br>на хорошее настроение</h2>
+      </div>
+      <div class="todo-list">
+        <label class="todo"><input type="checkbox"><span class="custom-check">✓</span><span>Выпить что-нибудь вкусное</span><small>важно</small></label>
+        <label class="todo"><input type="checkbox"><span class="custom-check">✓</span><span>Включить любимую песню</span><small>обязательно</small></label>
+        <label class="todo"><input type="checkbox"><span class="custom-check">✓</span><span>Улыбнуться своему отражению</span><small>ты прекрасна</small></label>
+        <label class="todo"><input type="checkbox"><span class="custom-check">✓</span><span>Напомнить себе, что ты молодец</span><small>самое важное</small></label>
+      </div>
+    </section>
+
+    <section class="final-card">
+      <div class="final-flower">✿</div>
+      <span class="mini-label">маленькое послание</span>
+      <h2>И напоследок...</h2>
+      <p>Пусть у тебя будет больше поводов смеяться до слёз, людей, рядом с которыми спокойно, и моментов, когда ты думаешь: «Вот сейчас я счастлива».</p>
+      <div class="signature">С теплом, для Яны <span>♡</span></div>
+      <button class="heart-btn" id="heartBtn" aria-label="Отправить сердечко">♡</button>
+      <div class="heart-count"><span id="heartCount">0</span> виртуальных объятий отправлено</div>
+    </section>
+  </main>
+
+  <footer>made with a little bit of sunshine <span>✳</span></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
